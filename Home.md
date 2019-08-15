@@ -19,3 +19,4 @@ APIs and classes related to Network must be used in threads other than main thre
 
 When blocking at "InputStream.read" ( this "InputStream" is retrieved by "Socket.getInputStream") , it is necessary to invoke "Socket.close" and "InputStream.close" to return from "InputStream.read".
 
+After closing "Socket", new "Socket" must be instantiated to re-connect.
